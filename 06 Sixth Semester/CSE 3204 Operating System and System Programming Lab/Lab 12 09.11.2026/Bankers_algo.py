@@ -57,7 +57,7 @@ def bankers_algo():
 
     print("\nSystem is in safe state")
     print("Safe sequence: ", end='')
-    print(" -> ".join(f"P{i}" for i in safe_seq)) continue
+    print(" -> ".join(f"P{i}" for i in safe_seq))
 
 
 bankers_algo()
