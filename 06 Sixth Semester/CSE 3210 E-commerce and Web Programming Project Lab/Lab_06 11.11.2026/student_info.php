@@ -1,10 +1,6 @@
 <?php
 session_start();
-// echo md5(123);
-//include "connect.php";
 require "connect.php";
-$name="Mr X";
-$_SESSION["name"]="Mr Y";
 
 if (isset($_POST['submit'])) {
     $student_id   = $_POST['student_id'];
