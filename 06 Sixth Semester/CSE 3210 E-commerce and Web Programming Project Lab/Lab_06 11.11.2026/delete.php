@@ -6,8 +6,10 @@
     $result=mysqli_query($conn,$sql);
     if($result){
         echo "Record deleted successfully!";
-        header("location:student_info.php");
+        //header("location:student_info.php");
     }
     else{
         die("Deletion failed: " . mysqli_error($conn));
     }
+
+?>
