@@ -47,6 +47,7 @@ even:
 display:
     mov ah,2
     int 21h
+    jmp exit
 
 exit:
     mov ah,4ch

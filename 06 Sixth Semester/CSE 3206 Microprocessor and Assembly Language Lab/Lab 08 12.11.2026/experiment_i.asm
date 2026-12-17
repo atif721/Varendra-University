@@ -3,8 +3,8 @@
 
 .data
     a      db  'Enter the character y or Y: $'
-    msg_1  db  0dh, 0ah,  '*VU_CSE* $'
-    msg_2  db  0dh, 0ah,'The input character is not "y" or "Y".$'
+    msg_1  db  13,10, '*VU_CSE* $'
+    msg_2  db  13,10, 'The input character is not "y" or "Y".$'
 
 .code
 
